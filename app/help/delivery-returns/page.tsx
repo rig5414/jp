@@ -1,0 +1,4 @@
+import { PageShell } from '@/components/JP/page-shell'
+
+export const metadata = { title: 'Delivery & returns | JP', description: 'JP delivery, packaging and returns information.' }
+export default function DeliveryPage() { return <PageShell><section className="info-page"><p className="eyebrow">We have you covered</p><h1>Delivery <em>& returns.</em></h1><div className="info-list"><div><h2>Delivery</h2><p>Orders are carefully wrapped and delivered across Kenya. Complimentary delivery in Mombasa applies to orders over KSh 10,000. Our team confirms delivery details after checkout.</p></div><div><h2>Returns</h2><p>Contact us within 7 days of delivery for return guidance. Pieces must be unused, unworn and returned in their original packaging.</p></div><div><h2>Need help?</h2><p>We are happy to help with sizing, gifting and delivery questions through our contact page.</p></div></div></section></PageShell> }

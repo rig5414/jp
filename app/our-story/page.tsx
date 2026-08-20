@@ -1,0 +1,4 @@
+import { PageShell } from '@/components/JP/page-shell'
+
+export const metadata = { title: 'Our story | JP — Jasho Pays', description: 'Learn about the JP point of view: considered contrast, modern heirlooms and expressive details.' }
+export default function StoryPage() { return <PageShell><section className="story-page"><p className="eyebrow">The JP point of view</p><h1>Details that<br /><em>stay with you.</em></h1><div className="story-copy story-copy-wide"><p>Jasho Pays began with a simple belief: the objects we choose should feel like a continuation of who we are. JP is a study in considered contrast — golden light against black, the bold beside the understated, and pieces that become unmistakably yours.</p><p>We curate jewellery, timepieces, footwear and objects with a focus on material, proportion and the pleasure of wearing something that feels entirely right.</p></div></section></PageShell> }

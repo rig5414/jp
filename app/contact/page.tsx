@@ -1,0 +1,4 @@
+import { PageShell } from '@/components/JP/page-shell'
+
+export const metadata = { title: 'Contact JP | Jasho Pays', description: 'Contact the JP team for product, gifting and delivery support.' }
+export default function ContactPage() { return <PageShell><section className="info-page"><p className="eyebrow">Start a conversation</p><h1>Contact <em>JP.</em></h1><div className="contact-grid"><div><h2>Visit or call</h2><p>Old Town, Mombasa<br />Mon–Sat, 9:00–18:00</p><p>+254 700 000 000<br />hello@jashopays.com</p></div><form className="contact-form"><label>Name<input required placeholder="Your name" /></label><label>Email<input required type="email" placeholder="you@example.com" /></label><label>Message<textarea required rows={5} placeholder="How can we help?" /></label><button className="primary-button" type="submit">Send message →</button></form></div></section></PageShell> }
